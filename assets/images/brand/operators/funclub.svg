@@ -1,0 +1,14 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .fun-text { font-family: 'Comic Sans MS', cursive; font-size: 16px; font-weight: bold; fill: #FF6D00; }
+      .club-text { font-family: 'Comic Sans MS', cursive; font-size: 14px; fill: #FF6D00; }
+      .dot { fill: #FF6D00; }
+    </style>
+  </defs>
+  <text x="5" y="23" class="fun-text">Fun</text>
+  <text x="35" y="23" class="club-text">Club</text>
+  <circle cx="73" cy="18" r="2" class="dot"/>
+  <circle cx="78" cy="20" r="2" class="dot"/>
+  <circle cx="82" cy="18" r="2" class="dot"/>
+</svg>

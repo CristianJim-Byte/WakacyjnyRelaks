@@ -1,0 +1,11 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ecco-text { font-family: Georgia, serif; font-size: 18px; font-weight: bold; fill: #00897B; font-style: italic; }
+      .holiday-text { font-family: Georgia, serif; font-size: 12px; fill: #00897B; }
+    </style>
+  </defs>
+  <text x="5" y="24" class="ecco-text">Ecco</text>
+  <text x="40" y="24" class="holiday-text">Holiday</text>
+  <line x1="5" y1="27" x2="75" y2="27" stroke="#00897B" stroke-width="1"/>
+</svg>

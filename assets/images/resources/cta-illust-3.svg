@@ -1,0 +1,71 @@
+<svg viewBox="0 0 216 216" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="passportGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565a0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0b1d3a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="boardingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5dc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fffacd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Passport cover - back/shadow -->
+  <rect x="35" y="25" width="85" height="140" rx="3" fill="#0b1d3a" opacity="0.5" transform="translate(3, 3)"/>
+
+  <!-- Passport cover -->
+  <rect x="35" y="25" width="85" height="140" rx="3" fill="url(#passportGrad)" stroke="#0b1d3a" stroke-width="2"/>
+
+  <!-- Passport emblem/seal -->
+  <g transform="translate(77.5, 60)">
+    <!-- Gold circle background -->
+    <circle cx="0" cy="0" r="22" fill="#c8a96e"/>
+    <circle cx="0" cy="0" r="20" fill="#dbb87d" opacity="0.8"/>
+
+    <!-- Decorative star pattern -->
+    <polygon points="0,-15 3,-5 13,-3 5,3 7,13 0,9 -7,13 -5,3 -13,-3 -3,-5" fill="#0b1d3a"/>
+
+    <!-- Inner circle -->
+    <circle cx="0" cy="0" r="12" fill="#c8a96e" opacity="0.6"/>
+    <circle cx="0" cy="0" r="8" fill="#dbb87d"/>
+
+    <!-- Central emblem -->
+    <text x="0" y="3" font-family="Georgia" font-size="10" fill="#0b1d3a" text-anchor="middle" font-weight="bold">P</text>
+  </g>
+
+  <!-- Passport text details -->
+  <text x="77.5" y="105" font-family="Georgia" font-size="8" fill="#c8a96e" text-anchor="middle" font-weight="bold" opacity="0.8">PASSPORT</text>
+  <rect x="45" y="115" width="65" height="1" fill="#c8a96e" opacity="0.6"/>
+  <text x="77.5" y="128" font-family="Arial" font-size="6" fill="#c8a96e" text-anchor="middle" opacity="0.6">Republic of Poland</text>
+
+  <!-- Boarding pass - overlapping on right -->
+  <g transform="translate(50, 85)">
+    <!-- Boarding pass body -->
+    <rect x="0" y="0" width="95" height="65" fill="url(#boardingGrad)" stroke="#c8a96e" stroke-width="1.5"/>
+
+    <!-- Perforated line -->
+    <line x1="0" y1="18" x2="95" y2="18" stroke="#c8a96e" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+
+    <!-- Ticket number section -->
+    <text x="8" y="12" font-family="Arial" font-size="5" fill="#0b1d3a" font-weight="bold">BOARDING PASS</text>
+    <text x="8" y="28" font-family="monospace" font-size="4" fill="#0b1d3a">Passenger: POLAND</text>
+    <text x="8" y="35" font-family="monospace" font-size="4" fill="#0b1d3a">Flight: WZ 2025</text>
+    <text x="8" y="42" font-family="monospace" font-size="4" fill="#0b1d3a">Gate: A12 Seat: 12C</text>
+    <text x="8" y="49" font-family="monospace" font-size="4" fill="#0b1d3a">Date: 17 MAR 2026</text>
+
+    <!-- Barcode placeholder -->
+    <g opacity="0.5">
+      <line x1="8" y1="55" x2="12" y2="55" stroke="#0b1d3a" stroke-width="2"/>
+      <line x1="15" y1="55" x2="18" y2="55" stroke="#0b1d3a" stroke-width="1"/>
+      <line x1="20" y1="55" x2="25" y2="55" stroke="#0b1d3a" stroke-width="2"/>
+      <line x1="27" y1="55" x2="30" y2="55" stroke="#0b1d3a" stroke-width="1"/>
+      <line x1="32" y1="55" x2="37" y2="55" stroke="#0b1d3a" stroke-width="2"/>
+    </g>
+
+    <!-- Tear line -->
+    <line x1="70" y1="0" x2="70" y2="65" stroke="#c8a96e" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.7"/>
+  </g>
+
+  <!-- Shadow effect -->
+  <ellipse cx="108" cy="180" rx="50" ry="12" fill="#000" opacity="0.1"/>
+</svg>

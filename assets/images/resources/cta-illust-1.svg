@@ -1,0 +1,88 @@
+<svg viewBox="0 0 418 418" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="suitcaseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565a0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0b1d3a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="hatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8a96e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a68a54;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Airplane in background -->
+  <g opacity="0.8">
+    <circle cx="320" cy="80" r="3" fill="#c8a96e"/>
+    <path d="M 280 85 Q 320 75 360 85" stroke="#c8a96e" stroke-width="2" fill="none" stroke-dasharray="5,5"/>
+    <!-- Airplane body -->
+    <ellipse cx="320" cy="80" rx="15" ry="8" fill="#1565a0"/>
+    <!-- Wings -->
+    <polygon points="305,80 335,80 340,75 300,75" fill="#1565a0" opacity="0.7"/>
+  </g>
+
+  <!-- Sun hat on top -->
+  <g>
+    <!-- Hat brim -->
+    <ellipse cx="209" cy="95" rx="65" ry="18" fill="#c8a96e"/>
+    <!-- Hat crown -->
+    <circle cx="209" cy="70" r="35" fill="#e07b54"/>
+    <!-- Hat band -->
+    <rect x="174" y="95" width="70" height="8" fill="#1565a0"/>
+    <!-- Ribbon bow -->
+    <circle cx="160" cy="99" r="6" fill="#1565a0"/>
+    <circle cx="165" cy="99" r="6" fill="#1565a0"/>
+  </g>
+
+  <!-- Main suitcase -->
+  <g>
+    <!-- Suitcase body -->
+    <rect x="100" y="130" width="218" height="180" rx="15" fill="url(#suitcaseGrad)"/>
+
+    <!-- Suitcase highlight/shine -->
+    <rect x="105" y="135" width="208" height="30" rx="12" fill="#1e90ff" opacity="0.3"/>
+
+    <!-- Handle -->
+    <path d="M 140 130 Q 140 80 278 80 Q 278 130 278 130" stroke="#0b1d3a" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+    <!-- Center line/zipper -->
+    <line x1="209" y1="145" x2="209" y2="300" stroke="#c8a96e" stroke-width="2" opacity="0.6"/>
+
+    <!-- Travel stickers -->
+    <!-- Sticker 1 - Paris -->
+    <rect x="130" y="160" width="35" height="45" fill="#c8a96e" opacity="0.8" rx="2"/>
+    <text x="147" y="183" font-family="Arial" font-size="10" fill="#0b1d3a" text-anchor="middle" font-weight="bold">PARIS</text>
+    <circle cx="135" cy="165" r="3" fill="#e07b54"/>
+
+    <!-- Sticker 2 - Krakow -->
+    <rect x="245" y="150" width="40" height="50" fill="#e07b54" opacity="0.8" rx="2"/>
+    <text x="265" y="177" font-family="Arial" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">KRAKOW</text>
+
+    <!-- Sticker 3 - Round badge -->
+    <circle cx="170" cy="260" r="18" fill="#c8a96e" opacity="0.7"/>
+    <text x="170" y="265" font-family="Arial" font-size="10" fill="#0b1d3a" text-anchor="middle" font-weight="bold">ROMA</text>
+
+    <!-- Sticker 4 - Flag style -->
+    <rect x="280" y="200" width="32" height="40" fill="#1565a0" opacity="0.7" rx="2"/>
+    <text x="296" y="223" font-family="Arial" font-size="8" fill="#c8a96e" text-anchor="middle" font-weight="bold">NYC</text>
+
+    <!-- Small circular badges -->
+    <circle cx="220" cy="200" r="12" fill="#e07b54" opacity="0.6"/>
+    <circle cx="150" cy="230" r="10" fill="#c8a96e" opacity="0.5"/>
+
+    <!-- Decorative dots pattern -->
+    <circle cx="125" cy="270" r="2" fill="#c8a96e" opacity="0.4"/>
+    <circle cx="135" cy="280" r="2" fill="#c8a96e" opacity="0.4"/>
+    <circle cx="145" cy="275" r="2" fill="#c8a96e" opacity="0.4"/>
+  </g>
+
+  <!-- Suitcase wheels -->
+  <g>
+    <circle cx="140" cy="320" r="8" fill="#0b1d3a" opacity="0.8"/>
+    <circle cx="140" cy="320" r="5" fill="#333" opacity="0.5"/>
+    <circle cx="278" cy="320" r="8" fill="#0b1d3a" opacity="0.8"/>
+    <circle cx="278" cy="320" r="5" fill="#333" opacity="0.5"/>
+  </g>
+
+  <!-- Shadow -->
+  <ellipse cx="209" cy="335" rx="120" ry="15" fill="#000" opacity="0.1"/>
+</svg>

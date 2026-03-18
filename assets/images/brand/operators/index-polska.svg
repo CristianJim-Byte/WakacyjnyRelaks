@@ -1,0 +1,12 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .index-text { font-family: Georgia, serif; font-size: 18px; font-weight: bold; fill: #880E4F; }
+      .polska-text { font-family: Georgia, serif; font-size: 13px; fill: #880E4F; }
+    </style>
+  </defs>
+  <text x="5" y="22" class="index-text">Index</text>
+  <text x="52" y="22" class="polska-text">Polska</text>
+  <line x1="5" y1="25" x2="85" y2="25" stroke="#880E4F" stroke-width="1.5"/>
+  <path d="M 5 27 L 8 30 L 5 33" stroke="#880E4F" stroke-width="1" fill="none" stroke-linecap="round"/>
+</svg>

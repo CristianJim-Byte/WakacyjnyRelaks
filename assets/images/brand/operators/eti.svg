@@ -1,0 +1,10 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .eti-text { font-family: Arial, Helvetica, sans-serif; font-size: 28px; font-weight: bold; fill: #0D47A1; letter-spacing: 2px; }
+      .underline { fill: none; stroke: #0D47A1; stroke-width: 2; }
+    </style>
+  </defs>
+  <text x="12" y="28" class="eti-text">ETI</text>
+  <path d="M 10 32 L 50 32" class="underline"/>
+</svg>

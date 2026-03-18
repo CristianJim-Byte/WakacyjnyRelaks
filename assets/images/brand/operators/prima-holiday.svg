@@ -1,0 +1,13 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .prima-text { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; fill: #E91E63; }
+      .holiday-text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #E91E63; }
+    </style>
+  </defs>
+  <text x="5" y="24" class="prima-text">Prima</text>
+  <text x="45" y="24" class="holiday-text">Holiday</text>
+  <circle cx="8" cy="32" r="2" fill="#E91E63"/>
+  <circle cx="18" cy="33" r="2" fill="#E91E63"/>
+  <circle cx="28" cy="32" r="2" fill="#E91E63"/>
+</svg>

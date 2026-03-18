@@ -1,0 +1,11 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ok-text { font-family: 'Comic Sans MS', cursive; font-size: 18px; font-weight: bold; fill: #EF6C00; }
+      .tours-text { font-family: 'Comic Sans MS', cursive; font-size: 14px; fill: #EF6C00; }
+    </style>
+  </defs>
+  <text x="5" y="24" class="ok-text">OK</text>
+  <text x="30" y="24" class="tours-text">Tours</text>
+  <path d="M 5 28 Q 10 26 15 28" stroke="#EF6C00" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

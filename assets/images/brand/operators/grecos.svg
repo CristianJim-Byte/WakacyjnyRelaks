@@ -1,0 +1,12 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .grecos-text { font-family: Arial, Helvetica, sans-serif; font-size: 20px; font-weight: bold; fill: #0066B3; }
+      .sun { fill: #FFD700; }
+    </style>
+  </defs>
+  <text x="5" y="27" class="grecos-text">GRECOS</text>
+  <circle cx="125" cy="15" r="4" class="sun"/>
+  <line x1="125" y1="8" x2="125" y2="5" stroke="#FFD700" stroke-width="1"/>
+  <line x1="131" y1="15" x2="134" y2="15" stroke="#FFD700" stroke-width="1"/>
+</svg>

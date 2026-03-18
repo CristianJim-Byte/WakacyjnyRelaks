@@ -1,0 +1,56 @@
+<svg viewBox="0 0 174 174" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="planeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565a0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d4a8f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Flight trail - dotted path -->
+  <g stroke="#c8a96e" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="140" cy="30" r="1.5" fill="#c8a96e"/>
+    <circle cx="128" cy="38" r="1.5" fill="#c8a96e"/>
+    <circle cx="116" cy="48" r="1.5" fill="#c8a96e"/>
+    <circle cx="104" cy="58" r="1.5" fill="#c8a96e"/>
+    <circle cx="92" cy="68" r="1.5" fill="#c8a96e"/>
+    <circle cx="80" cy="78" r="1.5" fill="#c8a96e"/>
+    <circle cx="68" cy="88" r="1.5" fill="#c8a96e"/>
+    <circle cx="56" cy="98" r="1.5" fill="#c8a96e"/>
+    <circle cx="44" cy="108" r="1.5" fill="#c8a96e"/>
+  </g>
+
+  <!-- Paper airplane -->
+  <g>
+    <!-- Main body/fuselage -->
+    <polygon points="87,50 65,80 87,75 109,80" fill="url(#planeGrad)"/>
+
+    <!-- Left wing -->
+    <polygon points="87,75 40,90 65,80" fill="#1565a0" opacity="0.9"/>
+
+    <!-- Right wing -->
+    <polygon points="87,75 134,90 109,80" fill="#0d4a8f" opacity="0.85"/>
+
+    <!-- Cockpit/nose detail -->
+    <circle cx="87" cy="52" r="4" fill="#c8a96e" opacity="0.7"/>
+
+    <!-- Wing details - left -->
+    <line x1="65" y1="80" x2="50" y2="87" stroke="#c8a96e" stroke-width="1" opacity="0.5"/>
+    <line x1="65" y1="80" x2="55" y2="92" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+
+    <!-- Wing details - right -->
+    <line x1="109" y1="80" x2="124" y2="87" stroke="#c8a96e" stroke-width="1" opacity="0.5"/>
+    <line x1="109" y1="80" x2="119" y2="92" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+
+    <!-- Tail section upper -->
+    <polygon points="87,75 75,100 87,95" fill="#1565a0" opacity="0.8"/>
+
+    <!-- Tail section lower -->
+    <polygon points="87,75 99,100 87,95" fill="#0d4a8f" opacity="0.75"/>
+
+    <!-- Paper fold line detail -->
+    <line x1="87" y1="52" x2="87" y2="95" stroke="#c8a96e" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Glow/shadow effect -->
+  <ellipse cx="87" cy="110" rx="35" ry="8" fill="#000" opacity="0.08"/>
+</svg>

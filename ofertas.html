@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oferty Last Minute - Wakacyjny Relaks. Najlepsze okazje na wakacje w ostatniej chwili. Egipt, Turcja, Grecja, Tajlandia i więcej!">
+    <title>Last Minute | Wakacyjny Relaks - Biuro Podróży</title>
+
+    <!-- favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicons/favicon-16x16.png">
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <!-- CSS (same as index.html) -->
+    <link rel="stylesheet" href="assets/vendors/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/gotur.css">
+    <link rel="stylesheet" href="assets/vendors/gotur-icons/style.css">
+    <link rel="stylesheet" href="assets/vendors/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/vendors/animate/animate.min.css">
+    <link rel="stylesheet" href="assets/vendors/owl-carousel/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/vendors/owl-carousel/css/owl.theme.default.min.css">
+
+    <style>
+        :root {
+            --wr-gold: #c8a96e;
+            --wr-gold-light: #e0c992;
+            --wr-deep-blue: #0b1d3a;
+            --wr-ocean: #1565a0;
+            --wr-sand: #f5efe6;
+            --wr-coral: #e07b54;
+            --gotur-base: #c8a96e;
+            --gotur-base-rgb: 200, 169, 110;
+            --gotur-primary: #0b1d3a;
+            --gotur-primary-rgb: 11, 29, 58;
+        }
+
+        /* ===== PAGE HERO BANNER ===== */
+        .lm-hero {
+            position: relative;
+            min-height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            background: var(--wr-deep-blue);
+        }
+        .lm-hero__bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center 40%;
+            filter: brightness(0.5) saturate(0.8);
+        }
+        .lm-hero__content {
+            position: relative;
+            z-index: 2;
+            padding: 80px 20px 60px;
+        }
+        .lm-hero__badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(200,169,110,0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(200,169,110,0.3);
+            color: var(--wr-gold-light);
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+        .lm-hero__badge i {
+            font-size: 11px;
+        }
+        .lm-hero__title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 48px;
+            font-weight: 800;
+            color: #fff;
+            margin: 0 0 12px;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+        }
+        .lm-hero__subtitle {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 18px;
+            color: rgba(255,255,255,0.8);
+            margin: 0;
+        }
+        .lm-hero__breadcrumb {
+            position: absolute;
+            top: 20px;
+            left: 0;
+            right: 0;
+            z-index: 2;
+            padding: 0 30px;
+        }
+        .lm-hero__breadcrumb a {
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            font-size: 14px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .lm-hero__breadcrumb a:hover { color: var(--wr-gold-light); }
+        .lm-hero__breadcrumb span { color: rgba(255,255,255,0.4); margin: 0 8px; }
+
+        /* ===== FILTERS BAR ===== */
+        .lm-filters {
+            background: #fff;
+            padding: 24px 0;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        .lm-filters__inner {
+            display: flex;
+            gap: 12px;
+            align-items: end;
+            flex-wrap: wrap;
+        }
+        .lm-filters__group {
+            flex: 1;
+            min-width: 150px;
+        }
+        .lm-filters__group label {
+            display: block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #999;
+            margin-bottom: 6px;
+        }
+        .lm-filters__group select {
+            width: 100%;
+            padding: 10px 14px;
+            border: 2px solid #e8e4dc;
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            color: var(--wr-deep-blue);
+            background: #fff;
+            cursor: pointer;
+            transition: border-color 0.3s;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23999' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+        }
+        .lm-filters__group select:focus {
+            border-color: var(--wr-gold);
+            outline: none;
+        }
+        .lm-filters__btn {
+            padding: 10px 30px;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            color: var(--wr-deep-blue);
+            border: none;
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+        .lm-filters__btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(200,169,110,0.3);
+        }
+
+        /* ===== RESULTS BAR ===== */
+        .lm-results-bar {
+            padding: 20px 0;
+            background: var(--wr-sand);
+        }
+        .lm-results-bar__inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .lm-results-bar__count {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 15px;
+            color: var(--wr-deep-blue);
+            font-weight: 600;
+        }
+        .lm-results-bar__count strong {
+            color: var(--wr-gold);
+        }
+        .lm-results-bar__sort {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13px;
+            color: #999;
+        }
+        .lm-results-bar__sort a {
+            color: var(--wr-deep-blue);
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 6px;
+            transition: color 0.3s;
+        }
+        .lm-results-bar__sort a:hover,
+        .lm-results-bar__sort a.active {
+            color: var(--wr-gold);
+        }
+
+        /* ===== OFFER CARDS ===== */
+        .lm-grid {
+            padding: 50px 0;
+            background: #fff;
+        }
+        .lm-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(11,29,58,0.06);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            border: 1px solid rgba(200,169,110,0.08);
+            margin-bottom: 30px;
+            height: calc(100% - 30px);
+            display: flex;
+            flex-direction: column;
+        }
+        .lm-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(11,29,58,0.14);
+            border-color: rgba(200,169,110,0.2);
+        }
+        .lm-card__img {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+        .lm-card__img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .lm-card:hover .lm-card__img img {
+            transform: scale(1.06);
+        }
+        .lm-card__badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            color: var(--wr-deep-blue);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            z-index: 2;
+            text-transform: uppercase;
+            box-shadow: 0 4px 15px rgba(200,169,110,0.3);
+        }
+        .lm-card__discount {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            color: var(--wr-coral);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 800;
+            z-index: 2;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .lm-card__departure {
+            position: absolute;
+            bottom: 12px;
+            left: 14px;
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            color: var(--wr-deep-blue);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            z-index: 2;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .lm-card__body {
+            padding: 22px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .lm-card__rating {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .lm-card__stars {
+            display: flex;
+            gap: 2px;
+        }
+        .lm-card__stars i {
+            font-size: 13px;
+            color: #f5a623;
+        }
+        .lm-card__stars i.empty {
+            color: #ddd;
+        }
+        .lm-card__reviews {
+            font-size: 12px;
+            color: #999;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .lm-card__hotel {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--wr-deep-blue);
+            margin: 0 0 14px;
+            line-height: 1.35;
+        }
+        .lm-card__meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 18px;
+        }
+        .lm-card__meta i {
+            color: var(--wr-gold);
+            margin-right: 4px;
+            width: 14px;
+            text-align: center;
+        }
+        .lm-card__footer {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            margin-top: auto;
+            padding-top: 16px;
+            border-top: 1px solid rgba(200,169,110,0.1);
+        }
+        .lm-card__price {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .lm-card__price small {
+            display: block;
+            font-size: 12px;
+            color: #999;
+            font-weight: 400;
+        }
+        .lm-card__price strong {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--wr-coral);
+            line-height: 1;
+        }
+        .lm-card__price span {
+            font-size: 14px;
+            font-weight: 600;
+            color: #999;
+        }
+        .lm-card__btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            color: var(--wr-deep-blue);
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(200,169,110,0.25);
+        }
+        .lm-card__btn:hover {
+            background: linear-gradient(135deg, var(--wr-gold-light), var(--wr-gold));
+            color: var(--wr-deep-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(200,169,110,0.4);
+        }
+
+        /* ===== PAGINATION ===== */
+        .lm-pagination {
+            padding: 10px 0 50px;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+        .lm-pagination a, .lm-pagination span {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: 1px solid #eee;
+            color: var(--wr-deep-blue);
+        }
+        .lm-pagination a:hover {
+            border-color: var(--wr-gold);
+            color: var(--wr-gold);
+        }
+        .lm-pagination span.active {
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            border-color: var(--wr-gold);
+            color: var(--wr-deep-blue);
+            font-weight: 800;
+        }
+
+        /* ===== CTA SIDEBAR ===== */
+        .lm-cta {
+            background: linear-gradient(135deg, var(--wr-deep-blue) 0%, #122b52 100%);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            color: #fff;
+            margin-bottom: 30px;
+        }
+        .lm-cta__icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--wr-deep-blue);
+            margin: 0 auto 20px;
+        }
+        .lm-cta h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 8px;
+            color: #fff !important;
+        }
+        .lm-cta p {
+            font-size: 14px;
+            opacity: 0.8;
+            margin: 0 0 8px;
+            color: rgba(255,255,255,0.85) !important;
+        }
+        .lm-cta__phone {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--wr-gold-light);
+            margin: 0 0 20px;
+            display: block;
+        }
+        .lm-cta__btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            color: var(--wr-deep-blue);
+            border-radius: 12px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .lm-cta__btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(200,169,110,0.3);
+            color: var(--wr-deep-blue);
+        }
+
+        /* ===== DECORATIVE ELEMENTS ===== */
+        .lm-deco {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .lm-deco--butterfly {
+            width: 40px;
+            opacity: 0;
+            animation: lmButterflyFly 14s ease-in-out infinite;
+        }
+        @keyframes lmButterflyFly {
+            0% { transform: translate(0, 0) rotate(0deg) scale(0.7); opacity: 0; }
+            10% { opacity: 0.7; }
+            25% { transform: translate(80px, -50px) rotate(8deg) scale(0.8); }
+            50% { transform: translate(200px, -20px) rotate(-5deg) scale(0.75); }
+            75% { transform: translate(320px, -70px) rotate(6deg) scale(0.85); }
+            90% { opacity: 0.7; }
+            100% { transform: translate(450px, -40px) rotate(0deg) scale(0.7); opacity: 0; }
+        }
+        .lm-deco--butterfly-1 {
+            top: 15%;
+            left: 3%;
+        }
+        .lm-deco--butterfly-2 {
+            top: 55%;
+            right: 8%;
+            animation-delay: 5s;
+            animation-duration: 16s;
+        }
+        .lm-deco--butterfly-3 {
+            top: 85%;
+            left: 5%;
+            animation-delay: 9s;
+            animation-duration: 18s;
+        }
+        .lm-deco--plane {
+            width: 100px;
+            opacity: 0.12;
+            top: 3%;
+            right: 5%;
+            animation: lmPlaneFloat 8s ease-in-out infinite;
+        }
+        @keyframes lmPlaneFloat {
+            0%, 100% { transform: translateY(0) rotate(-3deg); }
+            50% { transform: translateY(-20px) rotate(0deg); }
+        }
+        /* Elegant divider line with ornament */
+        .lm-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            padding: 10px 0 30px;
+        }
+        .lm-divider__line {
+            height: 1px;
+            width: 80px;
+            background: linear-gradient(90deg, transparent, var(--wr-gold), transparent);
+        }
+        .lm-divider__ornament {
+            color: var(--wr-gold);
+            font-size: 14px;
+            opacity: 0.6;
+        }
+        /* Grid section position for deco */
+        .lm-grid {
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 991px) {
+            .lm-hero__title { font-size: 36px; }
+            .lm-filters__inner { gap: 8px; }
+            .lm-filters__group { min-width: 130px; }
+        }
+        @media (max-width: 575px) {
+            .lm-hero { min-height: 280px; }
+            .lm-hero__title { font-size: 28px; }
+            .lm-hero__subtitle { font-size: 15px; }
+            .lm-filters__inner { flex-direction: column; }
+            .lm-filters__group { min-width: 100%; }
+            .lm-card__img { height: 180px; }
+            .lm-deco { display: none !important; }
+        }
+
+        /* ===== Phone badge from index ===== */
+        .wr-phone-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--wr-gold), var(--wr-gold-light));
+            color: var(--wr-deep-blue);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            margin-left: 15px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(200, 169, 110, 0.3);
+            transition: all 0.3s ease;
+        }
+        .wr-phone-badge:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(200, 169, 110, 0.5);
+            color: var(--wr-deep-blue);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+
+        <!-- ===================== HEADER ===================== -->
+        <header class="main-header main-header--four sticky-header sticky-header--normal" role="banner">
+            <div class="container-fluid">
+                <div class="main-header__inner">
+                    <div class="main-header__logo logo-retina">
+                        <a href="index.html">
+                            <img src="assets/images/logo-wakacyjny.svg" alt="Wakacyjny Relaks - Biuro Podróży" width="200" height="45">
+                        </a>
+                    </div>
+                    <nav class="main-header__nav main-menu" aria-label="Menu główne">
+                        <ul class="main-menu__list">
+                            <li><a href="index.html">Strona Główna</a></li>
+                            <li class="current"><a href="ofertas.html">Last Minute</a></li>
+                            <li><a href="index.html#oferty">Oferty</a></li>
+                            <li><a href="index.html#o-nas">O Nas</a></li>
+                            <li><a href="index.html#kierunki">Kierunki</a></li>
+                            <li><a href="index.html#uslugi">Usługi</a></li>
+                            <li><a href="index.html#opinie">Opinie</a></li>
+                            <li><a href="index.html#blog">Aktualności</a></li>
+                            <li><a href="index.html#kontakt">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                    <div class="main-header__right">
+                        <a href="tel:+48627321545" class="wr-phone-badge">
+                            <i class="fas fa-phone-alt"></i> +48 62 732 15 45
+                        </a>
+                        <div class="mobile-nav__btn mobile-nav__toggler">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ===================== HERO BANNER ===================== -->
+        <section class="lm-hero">
+            <div class="lm-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&q=80');"></div>
+            <div class="lm-hero__breadcrumb">
+                <a href="index.html">Strona główna</a>
+                <span>/</span>
+                <a href="ofertas.html" style="color: var(--wr-gold-light);">Last Minute</a>
+            </div>
+            <div class="lm-hero__content">
+                <div class="lm-hero__badge"><i class="far fa-clock"></i> OFERTY LIMITOWANE</div>
+                <h1 class="lm-hero__title">Oferty Last Minute</h1>
+                <p class="lm-hero__subtitle">Śpiesz się — ilość miejsc ograniczona!</p>
+            </div>
+        </section>
+
+        <!-- ===================== FILTERS BAR ===================== -->
+        <div class="lm-filters">
+            <div class="container">
+                <div class="lm-filters__inner">
+                    <div class="lm-filters__group">
+                        <label>Kierunek</label>
+                        <select id="filterDest">
+                            <option value="">Wszystkie</option>
+                            <option>Egipt</option>
+                            <option>Turcja</option>
+                            <option>Grecja</option>
+                            <option>Tajlandia</option>
+                            <option>Malediwy</option>
+                            <option>Dominikana</option>
+                            <option>Hiszpania</option>
+                            <option>Cypr</option>
+                            <option>Malta</option>
+                        </select>
+                    </div>
+                    <div class="lm-filters__group">
+                        <label>Rodzaj</label>
+                        <select>
+                            <option>Wszystkie</option>
+                            <option>Wczasy</option>
+                            <option>Wycieczka</option>
+                            <option>Rejs</option>
+                            <option>Narty</option>
+                        </select>
+                    </div>
+                    <div class="lm-filters__group">
+                        <label>Wyżywienie</label>
+                        <select id="filterMeal">
+                            <option value="">Wszystkie</option>
+                            <option>All Inclusive</option>
+                            <option>Half Board</option>
+                            <option>BB</option>
+                        </select>
+                    </div>
+                    <div class="lm-filters__group">
+                        <label>Cena</label>
+                        <select id="filterPrice">
+                            <option value="">Wszystkie</option>
+                            <option value="1000">do 1 000 PLN</option>
+                            <option value="3000">1 000 - 3 000 PLN</option>
+                            <option value="99999">powyżej 3 000 PLN</option>
+                        </select>
+                    </div>
+                    <button class="lm-filters__btn" onclick="filterOffers()">
+                        <i class="fas fa-search"></i> Szukaj
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===================== RESULTS BAR ===================== -->
+        <div class="lm-results-bar">
+            <div class="container">
+                <div class="lm-results-bar__inner">
+                    <div class="lm-results-bar__count">Znaleziono <strong id="resultCount">12</strong> ofert</div>
+                    <div class="lm-results-bar__sort">
+                        Sortuj:
+                        <a href="#" class="active" onclick="sortOffers('price');return false;">Najtańsze</a> |
+                        <a href="#" onclick="sortOffers('rating');return false;">Najwyżej oceniane</a> |
+                        <a href="#" onclick="sortOffers('departure');return false;">Najszybszy wylot</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===================== OFFERS GRID ===================== -->
+        <section class="lm-grid">
+            <!-- Decorative butterflies -->
+            <img class="lm-deco lm-deco--butterfly lm-deco--butterfly-1" src="assets/images/decorative/butterfly-opt.gif" alt="" loading="lazy">
+            <img class="lm-deco lm-deco--butterfly lm-deco--butterfly-2" src="assets/images/decorative/butterfly-opt.gif" alt="" loading="lazy">
+            <img class="lm-deco lm-deco--butterfly lm-deco--butterfly-3" src="assets/images/decorative/butterfly-opt.gif" alt="" loading="lazy">
+            <!-- Decorative golden plane -->
+            <img class="lm-deco lm-deco--plane" src="assets/images/shapes/about-1-1.png" alt="" loading="lazy">
+
+            <div class="container">
+                <!-- Elegant divider -->
+                <div class="lm-divider">
+                    <span class="lm-divider__line"></span>
+                    <span class="lm-divider__ornament"><i class="fas fa-gem"></i></span>
+                    <span class="lm-divider__line"></span>
+                </div>
+
+                <div class="row" id="offersGrid">
+
+                    <!-- Card 1: Egipt Hurghada -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Egipt" data-meal="All Inclusive" data-price="365" data-rating="5" data-departure="3">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=600&q=80" alt="Albatros Aqua Park Resort" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-25% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 3 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                    <span class="lm-card__reviews">(42 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Albatros Aqua Park Resort ★★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Egipt — Hurghada</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>365</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Turcja Antalya -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Turcja" data-meal="All Inclusive" data-price="1032" data-rating="4" data-departure="5">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80" alt="Kleopatra Atlas Hotel" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__departure">✈ Wylot: za 5 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(38 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Kleopatra Atlas Hotel ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Turcja — Antalya</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>1 032</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Grecja Kreta -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Grecja" data-meal="Half Board" data-price="899" data-rating="4" data-departure="7">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&q=80" alt="Smartline Dimitra Beach" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-15% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 7 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(29 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Smartline Dimitra Beach ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Grecja — Kreta</span>
+                                    <span><i class="far fa-calendar"></i> 10 dni</span>
+                                    <span><i class="fas fa-utensils"></i> Half Board</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>899</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Cypr -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Cypr" data-meal="BB" data-price="859" data-rating="4" data-departure="4">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&q=80" alt="Louis Paphos Breeze" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__departure">✈ Wylot: za 4 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(21 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Louis Paphos Breeze ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Cypr — Pafos</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> BB</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>859</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Malta -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Malta" data-meal="BB" data-price="1037" data-rating="4" data-departure="6">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80" alt="Corinthia Hotel Malta" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-10% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 6 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(17 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Corinthia Hotel Malta ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Malta — Valletta</span>
+                                    <span><i class="far fa-calendar"></i> 5 dni</span>
+                                    <span><i class="fas fa-utensils"></i> BB</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>1 037</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Tajlandia -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Tajlandia" data-meal="BB" data-price="3453" data-rating="5" data-departure="8">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Amari Phuket" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-20% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 8 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                    <span class="lm-card__reviews">(33 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Amari Phuket ★★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Tajlandia — Phuket</span>
+                                    <span><i class="far fa-calendar"></i> 14 dni</span>
+                                    <span><i class="fas fa-utensils"></i> BB</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>3 453</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: Malediwy -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Malediwy" data-meal="All Inclusive" data-price="4412" data-rating="5" data-departure="5">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Sun Aqua Vilu Reef" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__departure">✈ Wylot: za 5 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                    <span class="lm-card__reviews">(45 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Sun Aqua Vilu Reef ★★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Malediwy</span>
+                                    <span><i class="far fa-calendar"></i> 10 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>4 412</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8: Dominikana -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Dominikana" data-meal="All Inclusive" data-price="6204" data-rating="5" data-departure="10">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&q=80" alt="Catalonia Bávaro" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-30% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 10 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                    <span class="lm-card__reviews">(28 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Catalonia Bávaro ★★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Dominikana — Punta Cana</span>
+                                    <span><i class="far fa-calendar"></i> 14 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>6 204</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9: Hiszpania -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Hiszpania" data-meal="Half Board" data-price="1299" data-rating="4" data-departure="4">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=600&q=80" alt="Meliá Lloret de Mar" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__departure">✈ Wylot: za 4 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(19 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Meliá Lloret de Mar ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Hiszpania — Costa Brava</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> Half Board</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>1 299</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 10: Grecja Rodos -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Grecja" data-meal="All Inclusive" data-price="1149" data-rating="4" data-departure="6">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" alt="Aqua Blu Boutique Hotel" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-18% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 6 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(31 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Aqua Blu Boutique Hotel ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Grecja — Rodos</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>1 149</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 11: Turcja Kemer -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Turcja" data-meal="All Inclusive" data-price="2180" data-rating="4" data-departure="9">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Club Med Kemer" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__departure">✈ Wylot: za 9 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i></div>
+                                    <span class="lm-card__reviews">(24 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Club Med Kemer ★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Turcja — Kemer</span>
+                                    <span><i class="far fa-calendar"></i> 10 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>2 180</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 12: Egipt Sharm -->
+                    <div class="col-lg-4 col-md-6 lm-offer" data-dest="Egipt" data-meal="All Inclusive" data-price="2890" data-rating="5" data-departure="7">
+                        <div class="lm-card">
+                            <div class="lm-card__img">
+                                <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=600&q=80" alt="Rixos Premium Seagate" loading="lazy">
+                                <span class="lm-card__badge">Last Minute!</span>
+                                <span class="lm-card__discount">-22% Off</span>
+                                <span class="lm-card__departure">✈ Wylot: za 7 dni</span>
+                            </div>
+                            <div class="lm-card__body">
+                                <div class="lm-card__rating">
+                                    <div class="lm-card__stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                    <span class="lm-card__reviews">(36 opinii)</span>
+                                </div>
+                                <h4 class="lm-card__hotel">Rixos Premium Seagate ★★★★★</h4>
+                                <div class="lm-card__meta">
+                                    <span><i class="fas fa-map-marker-alt"></i> Egipt — Sharm el-Sheikh</span>
+                                    <span><i class="far fa-calendar"></i> 7 dni</span>
+                                    <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                </div>
+                                <div class="lm-card__footer">
+                                    <div class="lm-card__price">
+                                        <small>od</small>
+                                        <strong>2 890</strong> <span>PLN/os.</span>
+                                    </div>
+                                    <a href="#" class="lm-card__btn">Sprawdź <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /.row -->
+
+                <!-- Pagination -->
+                <div class="lm-pagination">
+                    <a href="#">«</a>
+                    <span class="active">1</span>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">...</a>
+                    <a href="#">»</a>
+                </div>
+
+                <!-- CTA Banner -->
+                <div class="row justify-content-center" style="margin-top: 20px;">
+                    <div class="col-lg-6">
+                        <div class="lm-cta">
+                            <div class="lm-cta__icon"><i class="fas fa-headset"></i></div>
+                            <h4>Nie znalazłeś czegoś dla siebie?</h4>
+                            <p>Zadzwoń do nas — pomożemy znaleźć idealną ofertę!</p>
+                            <span class="lm-cta__phone">+48 62 732 15 45</span>
+                            <a href="tel:+48627321545" class="lm-cta__btn"><i class="fas fa-phone-alt"></i> Zadzwoń teraz</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FOOTER ===================== -->
+        <footer class="main-footer" role="contentinfo">
+            <div class="main-footer__top">
+                <div class="container">
+                    <div class="main-footer__top__inner">
+                        <div class="footer-widget__logo logo-retina">
+                            <a href="index.html"><img src="assets/images/logo-wakacyjny.svg" width="200" height="45" alt="Wakacyjny Relaks"></a>
+                        </div>
+                        <ul class="list-unstyled footer-widget__list">
+                            <li>
+                                <div class="footer-widget__list__icon"><i class="icon-email"></i></div>
+                                <div class="footer-widget__list__content">
+                                    <span class="footer-widget__list__subtitle">Napisz do nas</span>
+                                    <a href="mailto:biuro@wakacyjnyrelaks.pl">biuro@wakacyjnyrelaks.pl</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="footer-widget__list__icon"><i class="icon-telephone"></i></div>
+                                <div class="footer-widget__list__content">
+                                    <span class="footer-widget__list__subtitle">Zadzwoń</span>
+                                    <a href="tel:+48627321545">+48 62 732 15 45</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="footer-widget__list__icon"><i class="icon-clock-1"></i></div>
+                                <div class="footer-widget__list__content">
+                                    <span class="footer-widget__list__subtitle">Godziny otwarcia</span>
+                                    <p>Pon-Pt: 9:00 - 17:00</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="main-footer__bottom">
+                <div class="container">
+                    <div class="main-footer__bottom__inner">
+                        <p class="main-footer__copyright">
+                            &copy; 2026 Wakacyjny Relaks - Biuro Podróży. Wszelkie prawa zastrzeżone.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- /.page-wrapper -->
+
+    <!-- JS -->
+    <script src="assets/vendors/jquery/jquery-3.7.1.min.js"></script>
+    <script src="assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendors/wow/wow.js"></script>
+    <script src="assets/js/gotur.js"></script>
+
+    <script>
+    // Filter offers
+    function filterOffers() {
+        var dest = document.getElementById('filterDest').value;
+        var meal = document.getElementById('filterMeal').value;
+        var price = document.getElementById('filterPrice').value;
+        var cards = document.querySelectorAll('.lm-offer');
+        var visible = 0;
+
+        cards.forEach(function(card) {
+            var show = true;
+            if (dest && card.dataset.dest !== dest) show = false;
+            if (meal && card.dataset.meal !== meal) show = false;
+            if (price) {
+                var p = parseInt(card.dataset.price);
+                if (price === '1000' && p > 1000) show = false;
+                if (price === '3000' && (p < 1000 || p > 3000)) show = false;
+                if (price === '99999' && p < 3000) show = false;
+            }
+            card.style.display = show ? '' : 'none';
+            if (show) visible++;
+        });
+
+        document.getElementById('resultCount').textContent = visible;
+    }
+
+    // Sort offers
+    function sortOffers(by) {
+        var grid = document.getElementById('offersGrid');
+        var cards = Array.from(grid.querySelectorAll('.lm-offer'));
+
+        cards.sort(function(a, b) {
+            if (by === 'price') return parseInt(a.dataset.price) - parseInt(b.dataset.price);
+            if (by === 'rating') return parseInt(b.dataset.rating) - parseInt(a.dataset.rating);
+            if (by === 'departure') return parseInt(a.dataset.departure) - parseInt(b.dataset.departure);
+            return 0;
+        });
+
+        cards.forEach(function(card) { grid.appendChild(card); });
+
+        // Update active sort link
+        document.querySelectorAll('.lm-results-bar__sort a').forEach(function(a) { a.classList.remove('active'); });
+        event.target.classList.add('active');
+    }
+
+    // Parallax for hero background
+    (function() {
+        if (window.innerWidth < 768) return;
+        var heroBg = document.querySelector('.lm-hero__bg');
+        if (!heroBg) return;
+        heroBg.style.willChange = 'transform';
+        var ticking = false;
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                window.requestAnimationFrame(function() {
+                    var scrollY = window.scrollY;
+                    if (scrollY < 600) {
+                        heroBg.style.transform = 'translate3d(0,' + (scrollY * 0.35).toFixed(1) + 'px,0) scale(1.1)';
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+    })();
+    </script>
+</body>
+</html>

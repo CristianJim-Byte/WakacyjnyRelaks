@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Original high-res photos (not needed in repo)
+originals/
+NuevasImagenes/
+
+# Python
+__pycache__/
+*.pyc
+
+# Cloned templates
+clones/
+
+# IDE
+.vscode/
+.idea/
+
+# Config
+claude_desktop_config.json
+
+# Documentation (template docs, not our site)
+gotur-html-documentations/
+
+# Build/optimize scripts
+optimize-images.py
+assign-photos.py

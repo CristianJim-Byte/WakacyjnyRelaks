@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 70" width="320" height="70">
+  <defs>
+    <linearGradient id="goldGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#b8944e"/>
+      <stop offset="50%" style="stop-color:#c8a96e"/>
+      <stop offset="100%" style="stop-color:#b8944e"/>
+    </linearGradient>
+    <linearGradient id="sunGradD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8a96e"/>
+      <stop offset="100%" style="stop-color:#a07d3f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sun icon with rays -->
+  <g transform="translate(28, 35)">
+    <g opacity="0.6">
+      <line x1="0" y1="-22" x2="0" y2="-18" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="15.6" y1="-15.6" x2="12.7" y2="-12.7" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="22" y1="0" x2="18" y2="0" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="15.6" y1="15.6" x2="12.7" y2="12.7" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-15.6" y1="-15.6" x2="-12.7" y2="-12.7" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-22" y1="0" x2="-18" y2="0" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-15.6" y1="15.6" x2="-12.7" y2="12.7" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="22" x2="0" y2="18" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <circle cx="0" cy="0" r="12" fill="url(#sunGradD)" opacity="0.9"/>
+    <path d="M-20 10 Q-13 6, -6 10 T8 10 T22 10" fill="none" stroke="url(#goldGradD)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-18 15 Q-11 11, -4 15 T10 15 T24 15" fill="none" stroke="url(#goldGradD)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- Main text: Wakacyjny (dark for light bg) -->
+  <text x="58" y="32" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#0b1d3a" letter-spacing="1">Wakacyjny</text>
+
+  <!-- Secondary text: Relaks -->
+  <text x="58" y="56" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="22" font-weight="300" fill="url(#goldGradD)" letter-spacing="3">RELAKS</text>
+
+  <!-- Subtle tagline -->
+  <text x="235" y="56" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="8" font-weight="500" fill="#0b1d3a" opacity="0.4" letter-spacing="1.5">BIURO PODRÓŻY</text>
+
+  <!-- Thin decorative line -->
+  <line x1="58" y1="40" x2="155" y2="40" stroke="url(#goldGradD)" stroke-width="0.5" opacity="0.4"/>
+</svg>

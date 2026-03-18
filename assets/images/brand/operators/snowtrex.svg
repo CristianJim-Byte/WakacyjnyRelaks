@@ -1,0 +1,17 @@
+<svg viewBox="0 0 154 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .snow-text { font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: bold; fill: #42A5F5; }
+      .trex-text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #42A5F5; }
+      .snowflake { fill: #42A5F5; }
+    </style>
+  </defs>
+  <text x="5" y="24" class="snow-text">Snow</text>
+  <text x="50" y="24" class="trex-text">Trex</text>
+  <g class="snowflake" transform="translate(120, 14)">
+    <line x1="0" y1="-4" x2="0" y2="4" stroke="#42A5F5" stroke-width="1"/>
+    <line x1="-4" y1="0" x2="4" y2="0" stroke="#42A5F5" stroke-width="1"/>
+    <line x1="-2.8" y1="-2.8" x2="2.8" y2="2.8" stroke="#42A5F5" stroke-width="1"/>
+    <line x1="-2.8" y1="2.8" x2="2.8" y2="-2.8" stroke="#42A5F5" stroke-width="1"/>
+  </g>
+</svg>

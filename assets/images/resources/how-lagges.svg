@@ -1,0 +1,112 @@
+<svg viewBox="0 0 209 305" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="luggageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565a0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0d4a8f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0b1d3a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8a96e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a68a54;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Main suitcase body -->
+  <g>
+    <!-- Suitcase shell -->
+    <rect x="35" y="50" width="139" height="160" rx="12" fill="url(#luggageGrad)" stroke="#0b1d3a" stroke-width="2"/>
+
+    <!-- Top highlight/shine -->
+    <rect x="40" y="55" width="129" height="25" rx="10" fill="#1e90ff" opacity="0.25"/>
+
+    <!-- Center dividing line/zipper -->
+    <line x1="104.5" y1="65" x2="104.5" y2="200" stroke="#c8a96e" stroke-width="2" opacity="0.5"/>
+
+    <!-- Handle - top -->
+    <path d="M 70 50 Q 70 15 104.5 10 Q 139 15 139 50" stroke="url(#handleGrad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+    <!-- Handle details/grip lines -->
+    <line x1="85" y1="25" x2="85" y2="40" stroke="#0b1d3a" stroke-width="1" opacity="0.3"/>
+    <line x1="104.5" y1="12" x2="104.5" y2="20" stroke="#0b1d3a" stroke-width="1" opacity="0.3"/>
+    <line x1="124" y1="25" x2="124" y2="40" stroke="#0b1d3a" stroke-width="1" opacity="0.3"/>
+
+    <!-- Travel stickers -->
+    <!-- Paris sticker -->
+    <rect x="50" y="80" width="32" height="42" fill="#c8a96e" opacity="0.8" rx="2"/>
+    <rect x="52" y="82" width="28" height="38" fill="#dbb87d" opacity="0.6" rx="1"/>
+    <text x="66" y="105" font-family="Arial" font-size="9" fill="#0b1d3a" text-anchor="middle" font-weight="bold">PARIS</text>
+
+    <!-- Tokyo sticker -->
+    <rect x="100" y="90" width="35" height="38" fill="#e07b54" opacity="0.7" rx="2"/>
+    <text x="117.5" y="113" font-family="Arial" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">TOKYO</text>
+    <circle cx="105" cy="95" r="2" fill="#fff" opacity="0.5"/>
+    <circle cx="130" cy="95" r="2" fill="#fff" opacity="0.5"/>
+
+    <!-- London sticker -->
+    <rect x="130" y="75" width="28" height="40" fill="#1565a0" opacity="0.6" rx="2"/>
+    <text x="144" y="102" font-family="Arial" font-size="8" fill="#c8a96e" text-anchor="middle" font-weight="bold">LON</text>
+
+    <!-- Rome circular badge -->
+    <circle cx="65" cy="160" r="14" fill="#c8a96e" opacity="0.7"/>
+    <text x="65" y="165" font-family="Arial" font-size="9" fill="#0b1d3a" text-anchor="middle" font-weight="bold">ROMA</text>
+
+    <!-- Barcelona sticker -->
+    <rect x="115" y="155" width="32" height="35" fill="#e07b54" opacity="0.6" rx="2"/>
+    <text x="131" y="176" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle" font-weight="bold">BCNA</text>
+
+    <!-- Decorative elements -->
+    <circle cx="80" cy="130" r="3" fill="#e07b54" opacity="0.5"/>
+    <circle cx="140" cy="140" r="2.5" fill="#c8a96e" opacity="0.4"/>
+    <circle cx="55" cy="190" r="2" fill="#1565a0" opacity="0.3"/>
+  </g>
+
+  <!-- Luggage tag -->
+  <g transform="translate(150, 105)">
+    <!-- Tag body -->
+    <rect x="0" y="0" width="40" height="55" fill="#c8a96e" rx="2" stroke="#0b1d3a" stroke-width="1"/>
+    <rect x="2" y="2" width="36" height="51" fill="#dbb87d" opacity="0.8" rx="1"/>
+
+    <!-- Hole for attachment -->
+    <circle cx="20" cy="8" r="2" fill="#0b1d3a" opacity="0.6"/>
+
+    <!-- Tag lines -->
+    <line x1="5" y1="18" x2="35" y2="18" stroke="#0b1d3a" stroke-width="0.5" opacity="0.4"/>
+    <line x1="5" y1="25" x2="35" y2="25" stroke="#0b1d3a" stroke-width="0.5" opacity="0.4"/>
+    <line x1="5" y1="32" x2="35" y2="32" stroke="#0b1d3a" stroke-width="0.5" opacity="0.4"/>
+    <line x1="5" y1="39" x2="28" y2="39" stroke="#0b1d3a" stroke-width="0.5" opacity="0.4"/>
+
+    <!-- Attachment string -->
+    <line x1="20" y1="8" x2="20" y2="-15" stroke="#1565a0" stroke-width="1.5" opacity="0.7"/>
+  </g>
+
+  <!-- Wheels -->
+  <g>
+    <!-- Left wheel -->
+    <circle cx="65" cy="220" r="10" fill="#0b1d3a" opacity="0.85"/>
+    <circle cx="65" cy="220" r="6" fill="#333" opacity="0.5"/>
+    <circle cx="65" cy="220" r="3" fill="#555" opacity="0.3"/>
+
+    <!-- Right wheel -->
+    <circle cx="144" cy="220" r="10" fill="#0b1d3a" opacity="0.85"/>
+    <circle cx="144" cy="220" r="6" fill="#333" opacity="0.5"/>
+    <circle cx="144" cy="220" r="3" fill="#555" opacity="0.3"/>
+
+    <!-- Wheel axle -->
+    <line x1="65" y1="220" x2="144" y2="220" stroke="#0b1d3a" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <!-- Wheel support legs -->
+  <g stroke="#0b1d3a" stroke-width="2" fill="none" opacity="0.6">
+    <line x1="65" y1="200" x2="65" y2="210"/>
+    <line x1="144" y1="200" x2="144" y2="210"/>
+  </g>
+
+  <!-- Bottom details -->
+  <rect x="40" y="215" width="129" height="6" fill="#000" opacity="0.15" rx="2"/>
+
+  <!-- Subtle shadow -->
+  <ellipse cx="104.5" cy="235" rx="70" ry="15" fill="#000" opacity="0.1"/>
+
+  <!-- Accent stripe -->
+  <rect x="35" y="175" width="139" height="3" fill="#c8a96e" opacity="0.3"/>
+</svg>
